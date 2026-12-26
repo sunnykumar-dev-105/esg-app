@@ -1,42 +1,47 @@
+<div align="center">
+
 # ESG Post Office
 
-<p align="center">
-  <img src="assets/logo.png" alt="ESG Post Office Logo" width="200"/>
-</p>
+**Historical Flutter prototype · India Post sustainability reporting**
 
-[![Flutter Version](https://img.shields.io/badge/Flutter-3.4.3-blue.svg)](https://flutter.dev/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+Resource monitoring, environmental information and mobile-first ESG workflows.
 
-A comprehensive Flutter application for tracking and managing environmental sustainability metrics in post offices. This project aims to help postal services monitor and reduce their carbon footprint through various sustainability initiatives.
+[Companion BRSR dashboard and mobile archive](https://github.com/sunnykumar-dev-105/mobile_computing) · [Project portfolio](https://github.com/sunnykumar-dev-105/sunnykumar-dev-105/blob/main/PROJECTS.md)
 
-## 🌟 Features
+</div>
 
-- **Bill Management**
-  - Electricity consumption tracking
-  - Water usage monitoring
-  - Fuel consumption analytics
-  - Solar panel integration
+## Overview
 
-- **Carbon Credits**
-  - Real-time carbon footprint calculation
-  - CO₂ savings tracking
-  - Environmental impact analytics
+This prototype explores how postal-office teams might capture utility information, track operational sustainability and make environmental indicators easier to understand. It is part of the historical ESG/BRSR work, not a current commercial or governmental deployment.
 
-- **Dashboard**
-  - Comprehensive overview of sustainability metrics
-  - Real-time alerts and notifications
-  - Performance trends and analytics
+| Area | Intended workflows |
+| :--- | :--- |
+| Resource management | Electricity, water, fuel and solar information |
+| Sustainability metrics | Carbon-related indicators and environmental analytics |
+| Operational dashboard | Historical overview of trends and resource activity |
+| Mobile interaction | Flutter, Riverpod and Firebase integration |
 
-## 🚀 Getting Started
+## Technology
 
-### Prerequisites
+Flutter / Dart · Firebase Authentication · Cloud Firestore · Riverpod · ML Kit · historical AI integration. See `pubspec.yaml` for pinned project dependencies.
 
-- Flutter SDK ≥ 3.4.3
-- Dart SDK ≥ 3.0.0
-- Firebase account
-- OpenAI API key (for AI features)
+## Historical source and local setup
 
-### Installation
+This project requires a compatibility and security review before running with real data. For isolated local inspection with empty configuration and disposable Firebase resources:
 
-1. Clone the repository:
+```sh
+git clone https://github.com/sunnykumar-dev-105/esg-app.git
+cd esg-app
+cp .env.example .env
+flutter pub get
+```
+
+A blank environment file satisfies the historical asset configuration; it does not enable AI access. Verify current SDK compatibility and configure your own test Firebase project before trying a build. No live credential should be added to a mobile application asset, even if git-ignored. Any production AI feature should call a purpose-built server-side integration that protects credentials.
+
+## Security and limitations
+
+- Do not publish an app containing provider secrets or use real operational records for testing.
+- Legacy dependencies, access policies, calculated indicators and deployment behavior have not been revalidated in this documentation refresh.
+- No measured carbon reductions, certified reporting accuracy, or current deployment are claimed.
+
+The separate Post4Planet follow-on project is under development.
