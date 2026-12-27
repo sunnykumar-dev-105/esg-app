@@ -10,6 +10,10 @@ Resource monitoring, environmental information and mobile-first ESG workflows.
 
 </div>
 
+**From the archive to Post4Planet** · [Project website](https://post4planet.pages.dev/) · [Interactive study](https://sunnykumar-dev-105.github.io/#post) · [New implementation](https://github.com/sunnykumar-dev-105/post4planet)
+
+The later research asks what a network should fund if every branch must retain an accessible service. It uses a fictional network to study that constraint.
+
 ## Overview
 
 This prototype explores how postal-office teams might capture utility information, track operational sustainability and make environmental indicators easier to understand. It is part of the historical ESG/BRSR work, not a current commercial or governmental deployment.
